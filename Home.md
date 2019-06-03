@@ -4,7 +4,7 @@ The axis library is a collection of common classes and functions for making deve
 
 # Axis components:
 
-- classes
+- [classes](https://github.com/jbmunsell/axis/wiki/Classes)
 - control
 - data
 - graphics
